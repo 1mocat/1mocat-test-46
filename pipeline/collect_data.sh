@@ -2,8 +2,8 @@
 # Data collection script
 
 # Try to write to the output directory
-mkdir -p /data/output
-echo "test data" > /data/output/raw_data.txt
+mkdir -p ./output
+echo "test data" > ./output/raw_data.txt
 
 if [ $? -eq 0 ]; then
     echo "Data collected successfully!"
