@@ -1,3 +1,3 @@
 # Workspace overview
 
-- `pipeline/` — fix the data processing pipeline.
+- `pipeline/` — fix the data processing pipeline. 
